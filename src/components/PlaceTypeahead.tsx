@@ -161,7 +161,6 @@ export function PlaceTypeahead() {
             type="button"
             aria-label="Clear search"
             className="absolute top-1/2 right-2.5 -translate-y-1/2 rounded-sm text-muted-foreground hover:text-foreground"
-            // onMouseDown (not onClick) so this fires before the native blur the mousedown triggers.
             onMouseDown={handleClear}
           >
             <X className="h-4 w-4" />
